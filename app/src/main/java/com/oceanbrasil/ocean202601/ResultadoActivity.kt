@@ -34,7 +34,7 @@ class ResultadoActivity : ComponentActivity() {
                         verticalArrangement = Arrangement.Center,
                         horizontalAlignment = Alignment.CenterHorizontally
                     ) {
-                        Text(nomeRecebidox,
+                        Text(nomeRecebido,
                             fontSize = 64.sp)
                     }
                 }
